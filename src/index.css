@@ -1,0 +1,272 @@
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Satoshi:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ── Tailwind layers ── */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ════════════════════════════════════════════════════════════
+   DESIGN TOKENS  — change these to retheme the entire app
+════════════════════════════════════════════════════════════ */
+:root {
+  /* Primary green scale */
+  --color-primary-50:  #f0fdf4;
+  --color-primary-100: #dcfce7;
+  --color-primary-200: #bbf7d0;
+  --color-primary-300: #86efac;
+  --color-primary-400: #4ade80;
+  --color-primary-500: #22c55e;
+  --color-primary-600: #16a34a;
+  --color-primary-700: #15803d;
+  --color-primary-800: #166534;
+  --color-primary-900: #14532d;
+
+  /* Deep forest neutrals */
+  --color-forest-800: #1a3a2a;
+  --color-forest-900: #0d1f15;
+
+  /* Accent lime */
+  --color-accent:     #a3e635;
+  --color-accent-dim: #84cc16;
+
+  /* UI surfaces */
+  --color-surface: #f8fdf9;
+  --color-card:    #ffffff;
+  --color-border:  #e2f0e8;
+  --color-muted:   #6b7280;
+  --color-text:    #111827;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(22, 163, 74, 0.08);
+  --shadow-md: 0 4px 16px rgba(22, 163, 74, 0.12);
+  --shadow-lg: 0 12px 40px rgba(22, 163, 74, 0.18);
+  --shadow-xl: 0 24px 60px rgba(22, 163, 74, 0.22);
+
+  /* Border radius */
+  --radius-sm:   8px;
+  --radius-md:   14px;
+  --radius-lg:   22px;
+  --radius-xl:   32px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-display: 'Clash Display', sans-serif;
+  --font-body:    'Satoshi', sans-serif;
+}
+
+/* ════════════════════════════════════════════════════════════
+   BASE
+════════════════════════════════════════════════════════════ */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-surface);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    line-height: 1.15;
+  }
+
+  ::-webkit-scrollbar        { width: 5px; }
+  ::-webkit-scrollbar-track  { background: var(--color-primary-50); }
+  ::-webkit-scrollbar-thumb  { background: var(--color-primary-500); border-radius: 4px; }
+}
+
+/* ════════════════════════════════════════════════════════════
+   COMPONENT LAYER  (shadcn-style reusable classes)
+════════════════════════════════════════════════════════════ */
+@layer components {
+
+  /* ── Buttons ── */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-semibold text-sm
+           rounded-sm cursor-pointer border-none select-none whitespace-nowrap
+           transition-all duration-200;
+    font-family: var(--font-body);
+  }
+
+  .btn-primary {
+    @apply btn px-6 py-[11px] text-white;
+    background: var(--color-primary-600);
+    box-shadow: var(--shadow-sm);
+  }
+  .btn-primary:hover {
+    background: var(--color-primary-700);
+    box-shadow: var(--shadow-md);
+    @apply -translate-y-px;
+  }
+  .btn-primary:active { @apply translate-y-0; }
+
+  .btn-outline {
+    @apply btn px-6 py-[10px];
+    color: var(--color-primary-700);
+    border: 1.5px solid var(--color-primary-300);
+  }
+  .btn-outline:hover {
+    background: var(--color-primary-50);
+    border-color: var(--color-primary-500);
+  }
+
+  .btn-ghost {
+    @apply btn px-4 py-[10px];
+    color: var(--color-muted);
+  }
+  .btn-ghost:hover {
+    background: var(--color-primary-50);
+    color: var(--color-primary-700);
+  }
+
+  .btn-lg  { @apply px-8 py-[14px] text-base rounded-md; }
+  .btn-sm  { @apply px-3 py-[7px] text-[13px]; }
+  .btn-icon { @apply p-[10px] w-10 h-10; }
+
+  .btn-white {
+    @apply btn px-8 py-[14px] text-base rounded-md font-bold;
+    background: white;
+    color: var(--color-primary-800);
+  }
+  .btn-white:hover { background: var(--color-primary-50); }
+
+  /* ── Card ── */
+  .card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    @apply overflow-hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 cursor-pointer;
+  }
+  .card-hover:hover {
+    box-shadow: var(--shadow-lg);
+    @apply -translate-y-[5px];
+  }
+
+  /* ── Badge ── */
+  .badge {
+    @apply inline-flex items-center gap-1 px-[10px] py-[3px] rounded-full
+           text-[11px] font-bold tracking-[0.4px] uppercase;
+  }
+  .badge-primary {
+    background: var(--color-primary-100);
+    color: var(--color-primary-800);
+  }
+  .badge-accent { @apply bg-[#ecfccb] text-[#3f6212]; }
+  .badge-gold   { @apply bg-[#fef3c7] text-[#92400e]; }
+  .badge-white  { background: rgba(255,255,255,0.15); @apply text-white backdrop-blur-sm; }
+
+  /* ── Form ── */
+  .form-input {
+    @apply w-full px-4 py-[11px] text-[15px] rounded-sm outline-none transition-all duration-200;
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background: white;
+    border: 1.5px solid var(--color-border);
+  }
+  .form-input:focus {
+    border-color: var(--color-primary-500);
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+  }
+  .form-input::placeholder { color: #9ca3af; }
+
+  .form-select {
+    @apply form-input cursor-pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b7280' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 40px;
+  }
+
+  .form-label {
+    @apply block text-[13px] font-semibold mb-[6px];
+    color: var(--color-muted);
+    font-family: var(--font-body);
+  }
+
+  .form-textarea { @apply form-input resize-y min-h-[120px]; }
+
+  /* ── Separator ── */
+  .separator {
+    @apply border-none h-px my-4;
+    background: var(--color-border);
+  }
+
+  /* ── Navigation ── */
+  .nav-link {
+    @apply text-sm font-semibold cursor-pointer py-[6px] px-3 relative transition-colors duration-200;
+    font-family: var(--font-body);
+    color: var(--color-muted);
+  }
+  .nav-link::after {
+    @apply content-[''] absolute bottom-[-2px] left-0 right-0 h-[2px] rounded-[2px] scale-x-0 transition-transform duration-200;
+    background: var(--color-primary-500);
+  }
+  .nav-link:hover, .nav-link.active { color: var(--color-primary-700); }
+  .nav-link:hover::after, .nav-link.active::after { @apply scale-x-100; }
+
+  /* ── Section eyebrow ── */
+  .section-eyebrow {
+    @apply flex items-center gap-2 text-[12px] font-bold tracking-[2.5px] uppercase;
+    color: var(--color-primary-600);
+  }
+  .section-eyebrow::before {
+    @apply content-[''] block w-6 h-[2px] rounded-[2px];
+    background: var(--color-primary-500);
+  }
+
+  /* ── Page hero ── */
+  .page-hero {
+    background: linear-gradient(
+      150deg,
+      var(--color-forest-900) 0%,
+      var(--color-primary-900) 50%,
+      var(--color-primary-800) 100%
+    );
+    @apply relative overflow-hidden;
+  }
+
+  /* ── Grid pattern ── */
+  .grid-pattern {
+    background-image:
+      linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  /* ── Dropdown ── */
+  .dropdown { @apply relative; }
+  .dropdown-panel {
+    @apply absolute top-[calc(100%+2px)] left-1/2 -translate-x-1/2 bg-white rounded-md
+           min-w-[220px] opacity-0 invisible pointer-events-none
+           transition-all duration-200 z-50;
+    box-shadow: 0 20px 60px rgba(0,0,0,.13);
+    border: 1px solid var(--color-border);
+    transform: translateX(-50%) translateY(-6px);
+  }
+  .dropdown:hover .dropdown-panel {
+    @apply opacity-100 visible pointer-events-auto;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .dropdown-item {
+    @apply block px-5 py-[11px] text-sm font-medium cursor-pointer transition-colors duration-150;
+    color: var(--color-text);
+  }
+  .dropdown-item:hover {
+    background: var(--color-primary-50);
+    color: var(--color-primary-700);
+  }
+}

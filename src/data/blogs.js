@@ -1,0 +1,88 @@
+export const BLOGS = [
+  {
+    id: 1,
+    slug: "fish-disease-prevention",
+    title: "Top 10 Fish Disease Prevention Strategies for 2025",
+    date: "March 1, 2025",
+    category: "Disease Management",
+    img: "🐟",
+    excerpt:
+      "Effective disease prevention is the cornerstone of profitable aquaculture. Learn the latest strategies top fish farmers use to keep stock healthy year-round.",
+    author: "Dr. Rajesh Kumar",
+    authorRole: "Founder & CEO",
+    readTime: "8 min",
+    paragraphs: [
+      "Disease prevention in aquaculture is far more cost-effective than reactive treatment — and in 2025, with drug-resistant strains on the rise, a proactive strategy is no longer optional for profitable fish farming. India's aquaculture sector has grown to become the world's second-largest fish producer, but disease outbreaks still account for an estimated ₹4,000 crore in annual losses.",
+      "Our field teams, working with over 15,000 fish farmers across 28 states, have identified ten consistently effective prevention strategies that, when applied together, can reduce disease-related mortality by up to 60%. These range from basic water quality management to advanced biosecurity protocols and prophylactic medicine programs.",
+      "Key among these strategies is regular water quality monitoring — at minimum twice weekly — covering dissolved oxygen, pH, ammonia, and nitrite levels. Research published by CIFA in late 2024 confirms that 73% of disease outbreaks in Indian freshwater ponds are directly preceded by a measurable water quality deterioration event.",
+      "Stocking density management is equally critical. Overcrowded ponds create physical stress, reduced oxygen availability, and elevated ammonia — a triple threat that suppresses fish immunity and creates ideal conditions for opportunistic pathogens. Our recommendation is to maintain stocking density at no more than 80% of carrying capacity, with a 10–15% buffer for weather-related oxygen fluctuations.",
+      "The remaining strategies include: proper feed storage and management to prevent mycotoxin contamination; scheduled prophylactic treatments with GMP-certified medicines; quarantine protocols for new stock; disinfection of farm equipment between pond visits; vaccination programs where available; and regular health monitoring by a qualified aquaculture veterinarian.",
+      "Animora offers free disease management consultations for fish farmers across India. Contact our veterinary helpline or speak to your nearest Animora authorized dealer to develop a customized prevention plan for your operation.",
+    ],
+  },
+  {
+    id: 2,
+    slug: "hatchery-water-quality",
+    title: "Optimizing Water Quality in Modern Hatcheries",
+    date: "February 18, 2025",
+    category: "Hatchery Management",
+    img: "🥚",
+    excerpt:
+      "Water quality directly determines hatchery success rates. This comprehensive guide covers pH, ammonia, dissolved oxygen, and temperature management.",
+    author: "Dr. Priya Nair",
+    authorRole: "Head of R&D",
+    readTime: "12 min",
+    paragraphs: [
+      "In hatchery operations, water quality is not merely important — it is everything. The difference between a 40% egg hatch rate and an 85% hatch rate often comes down to maintaining precise water quality parameters during the critical 48–96 hours between fertilization and first feeding. Yet many Indian hatchery operators still rely on daily visual checks rather than systematic monitoring.",
+      "Dissolved oxygen is the most immediately lethal parameter. Eggs require a minimum of 6mg/L DO at all times; values below 5mg/L cause irreversible developmental damage within hours. Modern hatcheries should invest in continuous DO monitoring with automated aeration triggers — a capital cost that typically pays back within a single season through improved hatch rates.",
+      "pH management is equally critical but more nuanced. Most freshwater fish eggs thrive in the pH range 7.0–7.8. Values outside this range affect chorion permeability, interfere with sperm motility in fertilization, and alter the toxicity of ammonia in the water. Carbon dioxide accumulation — a common problem in high-density incubation setups — can crash pH rapidly and is often the undiagnosed cause of poor hatch rates.",
+      "Ammonia toxicity is the most insidious threat in hatcheries because it builds gradually and its early effects — reduced hatch rates and larval deformities — are often attributed to genetic or disease factors. Total ammonia nitrogen should be maintained below 0.5mg/L in incubation systems, and below 0.25mg/L in larval rearing tanks during the first week post-hatch.",
+      "Water temperature management completes the critical quadrant. Most Indian freshwater species have narrow optimal temperature windows for egg development: catla, rohu, and mrigal eggs show best results between 26–30°C. Temperature fluctuations of even ±2°C during development can reduce hatch rates by 15–20% and increase deformity rates significantly.",
+      "Animora Pharma's HatchPure Water and SpawnGuard product range is specifically designed to support optimal water quality in hatchery environments. Contact us for a comprehensive hatchery water quality assessment.",
+    ],
+  },
+  {
+    id: 3,
+    slug: "antibiotic-resistance",
+    title: "Combating Antibiotic Resistance in Aquaculture",
+    date: "January 30, 2025",
+    category: "Research",
+    img: "🔬",
+    excerpt:
+      "Rising antibiotic resistance is a major challenge in aquaculture. Explore alternative treatment protocols and responsible antibiotic use guidelines.",
+    author: "Dr. Amit Sharma",
+    authorRole: "VP Operations",
+    readTime: "10 min",
+    paragraphs: [
+      "Antibiotic resistance in aquaculture is no longer a future threat — it is an immediate operational challenge affecting fish farmers across India and globally. A 2024 study monitoring Indian freshwater fish farms identified multi-drug resistant strains of Aeromonas hydrophila in 38% of sampled farms, compared to just 14% in the same study's 2019 baseline.",
+      "The primary driver of this escalation is straightforward: sub-therapeutic and prophylactic antibiotic use without veterinary oversight. When antibiotics are used at doses insufficient to eliminate pathogens — or when treatment courses are cut short — they create ideal selective pressure for resistant strains to emerge and proliferate.",
+      "Animora Pharma's response to this challenge is two-pronged. First, we have invested heavily in developing non-antibiotic alternatives including probiotics, organic acids, phytogenic feed additives, and immune-stimulant formulations that address the root causes of disease rather than its symptoms. These products now represent 40% of our product development pipeline.",
+      "Second, for cases where antibiotic treatment remains clinically necessary, we advocate strongly for veterinary-guided treatment protocols with proper diagnostic confirmation before any antibiotic is administered. Our nationwide team of aquaculture veterinarians provides this service to registered farm customers.",
+      "The regulatory landscape is also shifting. The Animal Medicines Act amendments expected in 2025-26 will require veterinary prescriptions for Schedule H aquaculture antibiotics — a development Animora Pharma has been advocating for and preparing its distribution network to support.",
+      "Fish farmers can future-proof their operations by establishing a relationship with a qualified aquaculture veterinarian, investing in rapid diagnostic testing equipment, transitioning to probiotic-supplemented feeding programs, and building relationships with suppliers committed to responsible antibiotic stewardship.",
+    ],
+  },
+  {
+    id: 4,
+    slug: "probiotics-fish-health",
+    title: "The Role of Probiotics in Modern Fish Farming",
+    date: "January 15, 2025",
+    category: "Innovation",
+    img: "🌱",
+    excerpt:
+      "Probiotics are revolutionizing fish health management. Discover how beneficial microbes boost immunity and reduce chemical treatment costs.",
+    author: "Dr. Sunita Patel",
+    authorRole: "Chief Veterinarian",
+    readTime: "7 min",
+    paragraphs: [
+      "The probiotic revolution that transformed livestock and poultry farming over the past decade is now reshaping aquaculture health management. For Indian fish farmers, probiotics represent a compelling value proposition: lower medicine costs, improved feed conversion, enhanced disease resistance, and products that align with increasingly stringent food safety requirements from export markets.",
+      "The mechanism is elegantly simple. Beneficial probiotic bacteria — primarily Bacillus, Lactobacillus, and Saccharomyces species — colonize the fish gut and pond environment, outcompeting pathogenic bacteria for nutrients and attachment sites, producing antimicrobial compounds, and stimulating the innate immune response of the fish.",
+      "Field trials conducted by Animora team across 150 fish farms in West Bengal, Andhra Pradesh, and Odisha demonstrated that farms using probiotic-supplemented feed consistently showed 25–35% reductions in antibiotic use, 12–18% improvements in feed conversion ratio, and 20–30% reductions in early-stage mortality.",
+      "The economic case is compelling. A typical 10-acre catla farm using conventional intensive management spends approximately ₹80,000–1,20,000 annually on antibiotics and disease treatments. Switching to a probiotic-first management approach with targeted antibiotic use only when diagnostically confirmed, our case studies show, reduces that spend to ₹35,000–55,000 — while simultaneously improving survival rates and harvest weights.",
+      "Animora is currently developing its ProbioAqua line of aquaculture-specific probiotic formulations, expected to launch in Q3 2025. These products will be available in both feed-additive and water-treatment formats, making them accessible to farms of all sizes.",
+      "Fish farmers interested in transitioning to a probiotic-integrated management approach can contact our veterinary team for a personalized transition plan and cost-benefit analysis.",
+    ],
+  },
+];
+
+export const getBlogBySlug = (slug) => BLOGS.find((b) => b.slug === slug);
